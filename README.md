@@ -23,7 +23,7 @@ To facilitate the development and evaluation of drone detection models, we intro
 ## Methodology
 In this study, we employ the YOLOv8 architecture, a popular and highly efficient object detection framework, for drone detection. YOLOv8, which stands for 'You Only Look Once' version 8, utilizes a single neural network to simultaneously predict bounding boxes and class probabilities for multiple objects in an image. This architecture offers real-time performance, making it ideal for drone detection applications.
 
-To enhance the model's performance and leverage pre-trained weights, you can utilize YOLOv8x trained best weight in  [HuggingFace repository](https://huggingface.co/doguilmak/Drone-Detection-YOLOv8x/tree/main/weight) 🤗. These weights have been trained on a YOLO Drone Detection Dataset dataset.
+To enhance the model's performance and leverage pre-trained weights, you can utilize available YOLOv8x pretrained weights. These weights have been trained on the YOLO Drone Detection Dataset.
 
 ## Experimental Setup
 To train and evaluate our drone detection model, we utilize the Colab platform, a cloud-based environment that provides access to powerful computing resources and deep learning libraries. Leveraging Colab's GPU acceleration capabilities, we train the YOLOv8 model using our curated dataset and fine-tune its parameters to optimize detection accuracy and efficiency.
@@ -63,7 +63,7 @@ It's important to note that this is a high-level overview of YOLO, and the algor
 
 We present comprehensive results of our drone detection model's performance on both the training and testing datasets. The evaluation metrics include precision, recall, and F1-score, which are standard measures to assess the model's detection accuracy. Additionally, we analyze the model's performance across various environmental conditions and discuss its strengths and limitations.
 
-<img  src="https://github.com/doguilmak/Drone-Detection-YOLOv8x/blob/main/results/results.png" width=1000  height=400 alt="github.com/doguilmak/"/>
+<img src="results/results.png" width=1000 height=400 alt="results"/>
 
 
 ## Conclusion
@@ -74,18 +74,5 @@ Our research addresses the critical need for reliable drone detection systems by
 
 ### Drone Detection with YOLOv8x
 
-In addition to this work, I have also developed drone detection models using YOLOv11x and YOLOv7.
 
-- You can find the YOLOv11x project or repository [here](https://github.com/doguilmak/Drone-Detection-YOLOv11x).
-
-- You can find the YOLOv7 project or repository [here](https://github.com/doguilmak/Drone-Detection-YOLOv7).
-
-<br>
-
-## Contact Me
-
-If you have something to say to me please contact me:
-
-*	X: [Doguilmak](https://x.com/Doguilmak)
-*	Mail address: doguilmak@gmail.com
 

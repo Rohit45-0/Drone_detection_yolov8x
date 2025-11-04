@@ -6,7 +6,7 @@ Thank you for your interest in the security of our project. If you believe you h
 
 ### Reporting Process
 
-1. **Email**: Please send an email to [doguilmak@gmail.com](mailto:doguilmak@gmail.com) with the subject line "Security Vulnerability Report."
+1. **Report**: Please open a GitHub issue in this repository to report a security vulnerability. Include "Security Vulnerability Report" in the issue title.
 
 2. **Include Details**: In your report, please provide a detailed description of the vulnerability, including:
 

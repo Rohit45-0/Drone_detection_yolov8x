@@ -223,14 +223,6 @@ We present comprehensive results of our drone detection model's performance on b
 ## Conclusion
 Our research addresses the critical need for reliable drone detection systems by proposing a comprehensive dataset and a state-of-the-art detection model using the YOLOv8 architecture. The availability of our curated dataset and the promising performance of our model offer valuable contributions to the field of drone detection. The outcomes of this study can pave the way for enhanced security measures and privacy protection in areas where drones pose potential risks.
 
-## Contact Me
-<p>If you have something to say to me please contact me:</p>
-
-<ul>
-  <li>Twitter: <a href="https://twitter.com/Doguilmak">Doguilmak</a></li>
-  <li>Mail address: doguilmak@gmail.com</li>
-</ul>
 """
-
 from datetime import datetime
 print(f"Changes have been made to the project on {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
